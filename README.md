@@ -4,6 +4,8 @@ Mount a file system from a disk image as a virtual file system. DiscUtils reads 
 
 This is a file-system mount tool. It also provides temporary in-memory and discard file systems.
 
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Requirements and build
 
 | Platform | Mount backend | Native requirements |
