@@ -9,6 +9,8 @@
 	<PackageReference Include="LTRData.DiscUtils" Version="*" />
 	<PackageReference Include="LTRData.DiscUtils.MountDokan" Version="*" />
 	<PackageReference Include="LTRData.DiscUtils.MountFuse" Version="*" />
+	<PackageReference Include="LTRData.FuseDotNet" Version="*" />
+	<PackageReference Include="DokanNet" Version="*" />
   </ItemGroup>
 
 </Project>
