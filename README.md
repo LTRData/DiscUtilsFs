@@ -16,15 +16,15 @@ Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTIN
 
 See [FuseDotNet](https://github.com/LTRData/FuseDotNet) for its native platform mappings and library-loading requirements. Access to raw devices also requires the appropriate device permissions.
 
-Use the .NET 10 SDK for the current source tree:
+Use a .NET SDK that supports `net11.0` for the current source tree:
 
 ```sh
 dotnet build DiscUtilsFs/DiscUtilsFs.csproj -c Release -f net10.0
 ```
 
-The project targets `net10.0`, `net9.0`, `net8.0`, `netstandard2.1` and `net48`. Select a runnable framework and install a compatible runtime on the target machine; .NET Standard is a compatibility target, not a standalone runtime. FreeBSD handling is compiled into the modern .NET targets.
+The project targets `net11.0`, `net10.0`, `netstandard2.1` and `net48`. Select a runnable framework and install a compatible runtime on the target machine; .NET Standard is a compatibility target, not a standalone runtime. FreeBSD handling is compiled into the modern .NET targets.
 
-Build outputs are placed under `Release/<framework>/`. The project restores `LTRData.DiscUtils`, `LTRData.DiscUtils.MountDokan` and `LTRData.DiscUtils.MountFuse` from NuGet.
+Build outputs are placed under `Release/<framework>/`. The project directly references `LTRData.DiscUtils`, `LTRData.DiscUtils.MountDokan`, `LTRData.DiscUtils.MountFuse`, `LTRData.FuseDotNet` and `DokanNet` from NuGet.
 
 ## Mount modes
 

@@ -1,12 +1,12 @@
 # Building and verifying DiscUtilsFs
 
-Use .NET 10 SDK and DiscUtilsFs.slnx or the single project. Directory.Build.props declares net10.0, net9.0, net8.0, netstandard2.1 and net48, enables nullable, sets root output paths and contains package/signing metadata. .NET Standard is not a standalone runtime; install the appropriate Framework reference assemblies for net48.
+Use a .NET SDK that supports net11.0 and DiscUtilsFs.slnx or the single project. Directory.Build.props declares net11.0, net10.0, netstandard2.1 and net48, enables nullable, sets root output paths and contains package/signing metadata. .NET Standard is not a standalone runtime; install the appropriate Framework reference assemblies for net48.
 
 ```sh
 dotnet build DiscUtilsFs/DiscUtilsFs.csproj -c Release -f net10.0
 ```
 
-Output is Release/net10.0/DiscUtilsFs.dll. NuGet restores floating LTRData.DiscUtils, LTRData.DiscUtils.MountDokan and LTRData.DiscUtils.MountFuse. Record resolved package versions; for changes across repositories use a local feed and verify the actual restored versions, not a published release. Preserve signing configuration; report missing prerequisites rather than bypassing signing.
+Output is Release/net10.0/DiscUtilsFs.dll. Direct NuGet references are floating LTRData.DiscUtils, LTRData.DiscUtils.MountDokan, LTRData.DiscUtils.MountFuse, LTRData.FuseDotNet and DokanNet. Record resolved package versions; for changes across repositories use a local feed and verify the actual restored versions, not a published release. Preserve signing configuration; report missing prerequisites rather than bypassing signing.
 
 Windows needs a compatible Dokan 2.x driver/runtime; Linux and FreeBSD need FUSE 3, kernel support and permission to mount. FreeBSD uses modern .NET on x64 as documented in README. Consult FuseDotNet and the DiscUtils adapter documentation for native loading requirements. Building managed code does not install these runtimes.
 
