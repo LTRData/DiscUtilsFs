@@ -1,7 +1,7 @@
 ---
 on:
   workflow_dispatch:
-  schedule: every 30 days
+  schedule: every 1mo
   skip-if-match: 'is:pr is:open author:app/github-actions in:body "gh-aw-workflow-id: docs-maintenance"'
 
 permissions:
