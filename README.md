@@ -1,5 +1,14 @@
 # DiscUtilsFs
 
+> [!IMPORTANT]
+> **This project has moved.**
+>
+> DiscUtilsFs is now developed and maintained as part of [LTRData/DiscUtils](https://github.com/LTRData/DiscUtils), under [Utilities/DiscUtilsFs](https://github.com/LTRData/DiscUtils/tree/LTRData.DiscUtils-initial/Utilities/DiscUtilsFs).
+>
+> This repository is retained to preserve its original source history and contributions. Please direct new issues, feature requests and contributions to the main DiscUtils repository.
+>
+> The documentation below is retained for historical reference.
+
 Mount a file system from a disk image as a virtual file system. DiscUtils reads the image and file-system structures; Dokan exposes the mounted view on Windows, and FUSE exposes it on Linux and FreeBSD.
 
 This is a file-system mount tool. It also provides temporary in-memory and discard file systems.
